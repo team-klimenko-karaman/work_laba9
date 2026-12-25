@@ -1,0 +1,8 @@
+.place__title {
+  margin:0;
+  font-size:40px;
+  line-height:48px;
+  font-weight:600;
+}
+
+@media (max-width:1024px){.place__title{font-size:30px;line-height:36px}}

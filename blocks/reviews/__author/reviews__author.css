@@ -1,0 +1,5 @@
+.reviews__author {
+  margin-bottom:24px;
+  font:500 14px/20px "IBM Plex Mono",monospace;
+  text-transform:uppercase;
+}

@@ -1,0 +1,7 @@
+.reviews {
+  padding:150px 77px 150px;
+}
+
+@media (max-width:1024px){.reviews{padding:80px 40px}}
+
+@media (max-width:480px){.reviews{padding:60px 20px}}

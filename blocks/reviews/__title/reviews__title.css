@@ -1,0 +1,10 @@
+.reviews__title {
+  max-width:480px;
+  margin:0;
+  font-size:40px;
+  line-height:48px;
+  font-weight:600;
+  margin-bottom:131px;
+}
+
+@media (max-width:768px){.reviews__title{margin-bottom:56px;font-size:30px;line-height:36px}}
