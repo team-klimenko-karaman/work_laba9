@@ -1,2 +1,9 @@
-.footer{display:flex;justify-content:center;align-items:center;min-height:696px;background:#ffcca6}
-@media (max-width:768px){.footer{min-height:300px}}
+.footer {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:698px;
+  background:#fdcca8;
+}
+
+@media (max-width:768px){.footer{height:300px}}

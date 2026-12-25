@@ -1,3 +1,11 @@
-.header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:54px 77px}
+.header {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:16px;
+  padding:54px 77px;
+}
+
 @media (max-width:1024px){.header{padding:32px 40px}}
+
 @media (max-width:480px){.header{padding:24px 20px}}

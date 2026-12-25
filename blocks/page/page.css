@@ -1,1 +1,9 @@
-.page{max-width:1440px;margin:0 auto;min-width:320px;font-family:Onest,Arial,sans-serif;color:#000;background:#fff;-webkit-font-smoothing:antialiased}
+.page {
+  max-width:1440px;
+  min-width:320px;
+  margin:0 auto;
+  font-family:Onest,Arial,sans-serif;
+  color:#000;
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+}
