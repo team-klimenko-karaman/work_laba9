@@ -1,0 +1,2 @@
+.place_reverse .place__image { order: 1; }
+@media (max-width: 768px) { .place_reverse .place__image { order: 0; } }
