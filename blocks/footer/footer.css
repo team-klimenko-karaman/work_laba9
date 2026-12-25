@@ -1,0 +1,2 @@
+.footer { display: flex; justify-content: center; align-items: center; min-height: 696px; background: #ffcca6; }
+@media (max-width: 768px) { .footer { min-height: 300px; } }
