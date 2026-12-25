@@ -1,0 +1,2 @@
+.intro__title{max-width:600px;margin:0;font-size:40px;line-height:48px;font-weight:600}
+@media (max-width:768px){.intro__title{font-size:30px;line-height:36px}}
