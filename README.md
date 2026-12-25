@@ -10,9 +10,9 @@
 
 # 
 
-# \- \[Сайт на GitHub Pages](https://team-klimenko-karaman.github.io/work\_laba9/)
+# \- \[Сайт на GitHub Pages](https://team-klimenko-karaman.github.io/work_laba9/)
 
-# \- \[Репозиторий](https://github.com/team-klimenko-karaman/work\_laba9)
+# \- \[Репозиторий](https://github.com/team-klimenko-karaman/work_laba9)
 
 # 
 
