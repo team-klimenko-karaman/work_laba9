@@ -1,0 +1,2 @@
+.reviews__title { max-width: 500px; margin: 0 0 128px; font-size: 40px; line-height: 48px; font-weight: 600; }
+@media (max-width: 768px) { .reviews__title { margin-bottom: 56px; font-size: 30px; line-height: 36px; } }
